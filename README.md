@@ -1,11 +1,16 @@
-EXPT 2a: LINEAR CONVOLUTION-USING-DFT
-AIM
+### EXPT 2a: LINEAR CONVOLUTION-USING-DFT
+
+
+### AIM
+
 To perform and verify linear convolution operation of two given sequences using SCILAB.
 
-APPARATUS REQUIRED
+### APPARATUS REQUIRED
+
 PC installed with SCILAB
 
-PROGRAM:
+### PROGRAM:
+
 LINEAR CONVOLUTION
 clc;
 clear;
@@ -45,9 +50,11 @@ title('Graphical Representation of output Signal y');
 
 ### CALCULATIONS:
 
-<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/6ef35aaa-ad91-47d1-8114-fe4f6e8e6477" />
+<img width="986" height="1600" alt="WhatsApp Image 2026-12-09 at 10 40 56 PM" src="https://github.com/user-attachments/assets/ae6be8cb-7462-44cd-bd8d-7f2b21ca8bc6" />
 
+<img width="913" height="1508" alt="WhatsApp Image 2026-12-09 at 10 41 14 PM" src="https://github.com/user-attachments/assets/7444920a-c1e9-4f4f-8b5d-4ff24c75570a" />
 
+<img width="897" height="1484" alt="WhatsApp Image 2026-12-09 at 10 41 33 PM" src="https://github.com/user-attachments/assets/4254d31c-368b-4000-9111-9f59a68035ad" />
 
 ### SAMPLE OUTPUT:
 
@@ -56,5 +63,5 @@ title('Graphical Representation of output Signal y');
 
 
 
-RESULT:
+### RESULT:
 Thus, the linear convolution of the two given sequences were performed and its result was verified.
